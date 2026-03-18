@@ -1,0 +1,376 @@
+*{
+    background-color: rgb(1, 7, 8);
+
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.image-class {
+    background-color: transparent;
+    width: 08%;
+    height: 08%;
+    filter: drop-shadow(2px 2px 10px #fff);
+}
+
+.img-log {
+    background-color: #111416; 
+  padding: 10px;
+  filter: drop-shadow(1px 1px 02px #b8e3f4);
+  }
+
+  .abt {
+    background-color: #ecf2f5;
+    position: absolute;
+    top: 5%;
+    right: 37%;
+    transform: translate(-60%, -50%);
+    padding: 5px 10px; /* Adjust padding as needed */
+    border: none;
+    border-radius: 20px; /* Adjust border-radius to make it more or less pill-shaped */
+    background-color:#d6dadd; 
+    color: rgb(15, 2, 2);
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .abt:hover {
+    background-color:rgb(69, 214, 233);
+  }
+
+  #hiddenLink {
+    text-decoration: none; /* Remove underline */
+    background-color: transparent;
+    }
+
+  .cur-job {
+    background-color: #ecf2f5;
+    position: absolute;
+    top: 5%;
+    right: 26%;
+    transform: translate(-60%, -50%);
+    padding: 5px 10px; /* Adjust padding as needed */
+    border: none;
+    border-radius: 20px; /* Adjust border-radius to make it more or less pill-shaped */
+    background-color: #d6dadd;
+    color: rgb(7, 5, 5);
+    font-size: 16px;
+    cursor: pointer;
+  transition: background-color 0.3s ease;
+  }
+
+  .cur-job:hover {
+    background-color:rgb(69, 214, 233);
+  }
+
+  .exp {
+    background-color: #ecf2f5;
+    position: absolute;
+    top: 5%;
+    right: 18%;
+    transform: translate(-60%, -50%);
+    padding: 5px 10px; /* Adjust padding as needed */
+    border: none;
+    border-radius: 20px; /* Adjust border-radius to make it more or less pill-shaped */
+    background-color: #d6dadd;
+    color: rgb(7, 5, 5);
+    font-size: 16px;
+    cursor: pointer;
+  transition: background-color 0.3s ease;
+  }
+
+  .exp:hover {
+    background-color:rgb(69, 214, 233);
+  }
+
+  .my-res {
+    background-color: #ecf2f5;
+    position: absolute;
+    top: 5%;
+    right: 09%;
+    transform: translate(-60%, -50%);
+    padding: 5px 10px; /* Adjust padding as needed */
+    border: none;
+    border-radius: 20px; /* Adjust border-radius to make it more or less pill-shaped */
+    background-color: #d6dadd;
+    color: rgb(7, 5, 5);
+    font-size: 16px;
+    cursor: pointer;
+  transition: background-color 0.3s ease;
+  }
+
+  .my-res:hover{
+    background-color:rgb(69, 214, 233);
+  }
+
+  .con {
+    background-color: #ecf2f5;
+    position: absolute;
+    top: 5%;
+    right: 03%;
+    transform: translate(-60%, -50%);
+    padding: 05px 10px; /* Adjust padding as needed */
+    border: none;
+    border-radius: 20px; /* Adjust border-radius to make it more or less pill-shaped */
+    background-color: #d6dadd;
+    color: rgb(7, 5, 5);
+    font-size: 16px;
+    cursor: pointer;
+  transition: background-color 0.3s ease;
+  }
+
+  .con:hover {
+    background-color:rgb(69, 214, 233);
+  }
+
+  .testq {
+    
+    position: absolute;
+    bottom:40%;
+    left: 300px;
+    font-size: xx-large;
+    font-weight: 100;
+    color:aquamarine
+  }
+
+  body {
+    color: rgb(245, 240, 240);
+}
+
+.profile-pic {
+  background-color: transparent;
+  position: absolute;
+    bottom: 0;
+    left: 185px;
+    transform: translateX(-50%);
+    image-rendering: pixelated;
+    height: 450px;
+    filter: brightness(0.5);  
+    opacity: 0.8;
+}
+
+.one-liner{
+  position: absolute;
+    bottom:35%;
+    left: 300px;
+    font-size: 15px;
+}
+
+.inline {
+  display: inline;
+  font-weight: 80;
+}
+
+.intro {
+  font-style: italic;
+  font-size:medium;
+  font-weight: 100;
+}
+
+.name {
+  font-family:  "Courier New", Courier, monospace;
+  font-style: oblique;
+  font-size: 50px;
+  font-weight: 100;
+  font-variant: small-caps;
+  color:aquamarine;
+}
+
+.short-des{
+  background-color: transparent;
+  position: absolute;
+  bottom: 50%;
+  right: 280px;
+}
+
+.wel{
+  position: absolute;
+  bottom: 40%;
+  right: 520px;
+  font-style: oblique;
+}
+
+.web {
+  position: absolute;
+  bottom: 20%;
+  right: 200px;
+  font-weight: 100;
+  font-size:500%;
+  color:aquamarine;
+}
+
+#abm {
+  position:relative;
+  
+}
+
+#para {
+  font-style:italic;
+  font-weight: 30;
+  font-size: larger;
+  opacity: 100;
+}
+
+.extra {
+  position: absolute;
+    top: 120px;
+    right: 90px;
+    height: 550px;
+    filter: drop-shadow(2px 2px 10px #fff);
+}
+
+#work {
+  font-size: 70px;
+  position:absolute;
+  left: 250px;
+  bottom: 480px;
+}
+
+#exp_rc {
+  font-size: 75px;
+  position:absolute;
+  left: 300px;
+  bottom: 390px;
+  font-style: italic;
+  color: #808080;
+}
+
+#details_work {
+  position:absolute;
+  left: 300px;
+  bottom: 320px;
+  font-size: 30px;
+  font-style: italic;
+  color:#b8e3f4;
+}
+
+#des1 {
+  position:absolute;
+  left: 320px;
+  bottom: 265px;
+  font-weight: 100;
+}
+
+#work_2 {
+  position:absolute;
+  left: 300px;
+  bottom: 140px;
+  font-size: 30px;
+  font-style: italic;
+  color:#b8e3f4;
+}
+
+#des2 {
+  position:absolute;
+  left: 320px;
+  bottom: 87px;
+  font-weight: 100;
+}
+
+#console {
+  background: transparent;
+  position:absolute;
+  right: 220px;
+  bottom: 350px;
+  transform: rotate(30deg);
+  width: 400px;
+}
+
+#cab {
+  background: transparent;
+  position:absolute;
+  width: 210px;
+  transform: rotate(30deg);
+}
+
+#cur_job {
+ background: transparent;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 80px;
+  color:#AAB7B8;
+  filter:drop-shadow(10px 06px 2px #2980B9);
+}
+
+#first {
+  
+  font-style: oblique;
+  font-weight: 80;
+}
+
+#para_second {
+  font-style: normal;
+  font-weight: 200;
+}
+
+#thanks_note {
+font-style: italic;
+font-size: 20px;
+font-weight: 80;
+}
+
+#endname {
+  font-size: 20px;
+  font-style: unset;
+  font-weight: 60;
+}
+
+.logo {
+  position: absolute;
+  background: transparent;
+  right: 600px;
+  top: 300px;
+  opacity: 0.9;
+}
+
+.abmar {
+  margin-left: 15px;
+}
+
+.curmar {
+  margin-left: 15px;
+}
+
+
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card-info {
+  padding: 20px;
+}
+
+.card-info h2 {
+  margin-top: 0;
+}
+
+.card-info p {
+  color: #555;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
